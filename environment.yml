@@ -1,0 +1,34 @@
+name: segment4pvlayout
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Core
+  - python=3.11
+  - pip
+
+  # PyTorch + CUDA 12.1 (GPU)
+  - pytorch=2.5
+  - torchvision=0.20
+  - torchaudio=2.5
+  - pytorch-cuda=12.1
+
+  # For using this env in Jupyter
+  - ipykernel
+
+  # Others
+  - pip:
+      - numpy
+      - pandas
+      - opencv-python
+      - transformers
+      - datasets
+      - evaluate
+      - albumentations
+      - matplotlib
+      - pillow
+      - tqdm
+      - requests

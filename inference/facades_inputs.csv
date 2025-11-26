@@ -1,0 +1,4 @@
+image_path,facade_width_m,facade_height_m,facade_id,lat,lon,azimuth_deg
+D:\facade2dim_data\lsaa_true\outputs_lsaa\Denmark_Copenhagen_way148000719_Fid729_F6gAusMcSvEoOi22hQy4Kg.jpg,38.1,24.0,Denmark_Copenhagen_way148000719_Fid729_F6gAusMcSvEoOi22hQy4Kg,55.69810029571935,12.594705308445402,10.7
+D:\facade2dim_data\lsaa_true\outputs_lsaa\Belgium_Brussels_way367762356_Fid154_w_ALf2hO-wI0Zo8NoFvpPQ.jpg,18.8,18.0,Belgium_Brussels_way367762356_Fid154_w_ALf2hO-wI0Zo8NoFvpPQ,50.83352056018115,4.3526471986963085,
+D:\facade2dim_data\lsaa_true\outputs_lsaa\USA_Chicago_way210684431_Fid2518_A7LWuwZtSiAMIvJ-cqhnGQ.jpg,21.9,16.0,USA_Chicago_way210684431_Fid2518_A7LWuwZtSiAMIvJ-cqhnGQ,41.907680107945644,-87.63343801,268.0
