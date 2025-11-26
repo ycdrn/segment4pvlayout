@@ -70,7 +70,7 @@ Use the template in `inference/facades_inputs.csv`. The expected columns are:
 
 **Optional**
 
-- `azimuth_deg` (float, default 180): facade azimuth (south = 180°)  
+- `azimuth_deg` (float, default 180): facade azimuth (according to PVGIS)  
 - `lat`, `lon` (floats): latitude and longitude for PVGIS  
 - `Y_spec_opt` (float): override specific yield in kWh/kWp (if you don’t want to call PVGIS)
 
@@ -84,6 +84,7 @@ bldg_002,./inference/imgs/bldg_002.jpg,10.0,15.0
 
 You can copy `inference/facades_inputs.csv`, replace the rows with your own facades, and keep the same filename.
 
+**Note**: The model expects orthorectified façade images. Non-rectified photos will give incorrect PV suitability masks and layouts.
 
 #### 2. Point the config to your files
 
